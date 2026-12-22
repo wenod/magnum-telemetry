@@ -5,7 +5,11 @@
   "name": "magnum-telemetry",
   "main": "src/index.ts",
   "compatibility_date": "2026-11-01",
-  "routes": [{ "pattern": "telemetry.magnumade.com", "custom_domain": true }],
+  // magnumade.com's stays for good: Magnums before 2026-12-22 send there.
+  "routes": [
+    { "pattern": "telemetry.magnumx.dev", "custom_domain": true },
+    { "pattern": "telemetry.magnumade.com", "custom_domain": true }
+  ],
   "workers_dev": false,
   "d1_databases": [
     { "binding": "DB", "database_name": "magnum-telemetry", "database_id": "37c3f6a0-48c1-4e09-a3ca-e4e34ccae763", "migrations_dir": "migrations" }

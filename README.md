@@ -1,8 +1,8 @@
 # Magnum Telemetry
 
-The server behind [Magnum](https://magnumade.com)'s optional telemetry: a Cloudflare Worker that takes OpenTelemetry traces (OTLP/HTTP JSON), keeps a few numbers per agent turn and tool call in D1, and shows them on a small dashboard for its owner.
+The server behind [Magnum](https://magnumx.dev)'s optional telemetry: a Cloudflare Worker that takes OpenTelemetry traces (OTLP/HTTP JSON), keeps a few numbers per agent turn and tool call in D1, and shows them on a small dashboard for its owner.
 
-Magnum's own runs at `https://telemetry.magnumade.com`. Run your own to see your team's agents without sending anything to Prayukta.
+Magnum's own runs at `https://telemetry.magnumx.dev`. Run your own to see your team's agents without sending anything to Prayukta.
 
 ## What it stores
 
